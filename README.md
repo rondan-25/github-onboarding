@@ -1,2 +1,2 @@
-# github-onboarding
-Materials for GitHub onboarding
+# GitHub Onboarding
+Materials for GitHub onboarding for CAID lab members.
