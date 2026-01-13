@@ -2,7 +2,7 @@
 # High-Level Git Guide
 
 ## Mental Model
-Local files → Git history → GitHub remote
+Local files > Git history > GitHub remote
 
 ## Daily Workflow
 git pull
