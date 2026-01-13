@@ -5,12 +5,16 @@
 Local files > Git history > GitHub remote
 
 ## Daily Workflow
-git pull
+
+```git pull
 git checkout -b feature/my-task
+```
 # work
-git add .
+
+```git add .
 git commit -m "Meaningful description"
 git push
+```
 
 ## Do
 - Pull before work
