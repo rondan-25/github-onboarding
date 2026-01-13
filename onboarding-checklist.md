@@ -1,14 +1,14 @@
 
-# GitHub Onboarding — 60-Minute Setup for Research & Analytics
+# GitHub Onboarding (~60 minutes)
 
-## Part A — Account & Platform Basics (10 minutes)
-- Create a GitHub account
+## Step 1: Account & Platform Basics 
+- Create a GitHub account: https://github.com/signup
 - Verify email
 - Upload profile photo
 - Enable 2FA
 
-## Part B — Core Concepts (30–45 minutes)
-Complete: https://skills.github.com → Introduction to GitHub
+## Step 2: Core Concepts 
+Complete Introduction to GitHub on GitHub Skills: https://github.com/skills/introduction-to-github
 
 You should understand:
 - Repositories
@@ -17,19 +17,20 @@ You should understand:
 - Pull requests
 - Merges
 
-## Part C — Local Setup
+## Step 3 — Local Setup
 Install Git and configure:
+
 ```
 git --version
 git config --global user.name "Your Name"
 git config --global user.email "your_email@example.com"
 ```
 
-## Part D — First Task
+## Step 4 — First Task
 1. Fork the repo
 2. Clone locally
 3. Create branch:
-   git checkout -b feature/yourname-test
+   ```git checkout -b feature/yourname-test```
 4. Edit a file
 5. Commit and push
 6. Open a pull request

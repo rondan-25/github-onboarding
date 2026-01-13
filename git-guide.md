@@ -1,5 +1,5 @@
 
-# Git Survival Guide for Analytics & Research
+# High-Level Git Guide
 
 ## Mental Model
 Local files → Git history → GitHub remote
