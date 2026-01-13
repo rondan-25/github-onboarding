@@ -8,7 +8,9 @@
 - Enable 2FA
 
 ## Step 2: Core Concepts 
-Complete Introduction to GitHub on GitHub Skills: https://github.com/skills/introduction-to-github
+1. Complete Introduction to GitHub on GitHub Skills: https://github.com/skills/introduction-to-github
+2. Watch Mine Dogucu's video on using GitHub: https://uci.yuja.com/V/Video?v=7999068&node=34059613&a=192345937&autoplay=1
+3. Optional: check out Happy GitHub with R (also great for Python): https://happygitwithr.com/
 
 You should understand:
 - Repositories
