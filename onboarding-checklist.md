@@ -19,7 +19,7 @@ You should understand:
 - Pull requests
 - Merges
 
-## Step 3 — Local Setup
+## Step 3: Local Setup
 Install Git and configure:
 
 ```
@@ -28,7 +28,7 @@ git config --global user.name "Your Name"
 git config --global user.email "your_email@example.com"
 ```
 
-## Step 4 — First Task
+## Step 4: First Task
 1. Fork the repo
 2. Clone locally
 3. Create branch:

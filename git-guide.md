@@ -22,7 +22,7 @@ git push
 - Descriptive messages
 - Ask early
 
-## Avoid
+## Don't
 - Working on main
 - Massive commits
 - Data dumps
